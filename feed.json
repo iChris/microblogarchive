@@ -7,6 +7,33 @@
 	"items": [
 		
 			{
+				"id": "http://ichris.micro.blog/2026/12/02/i-genuinely-appreciate-the-fun.html",
+				
+				"content_html": "<p>I genuinely appreciate the fun Threads is trying to have with social media. Look at all the options for post &ldquo;flair&rdquo; or whatever that kind of stuff is called. I still assume it&rsquo;ll get taken over by ads and ruined by Meta eventually.</p>\n<img src=\"uploads/2026/cleanshot-2026-12-02-at-9.21.41-am.png\" width=\"600\" height=\"277\" alt=\"The Threads posting social media interface shows a new thread creation window with a row of icons for adding images, GIFs, emojis, and other media options, highlighted in yellow.\">\n",
+				"content_text": "I genuinely appreciate the fun Threads is trying to have with social media. Look at all the options for post \"flair\" or whatever that kind of stuff is called. I still assume it'll get taken over by ads and ruined by Meta eventually. \n\n<img src=\"uploads/2026/cleanshot-2026-12-02-at-9.21.41-am.png\" width=\"600\" height=\"277\" alt=\"The Threads posting social media interface shows a new thread creation window with a row of icons for adding images, GIFs, emojis, and other media options, highlighted in yellow.\">\n",
+				"date_published": "2026-12-02T09:23:24-06:00",
+				"url": "https://microblog.chrisenns.com/2026/12/02/i-genuinely-appreciate-the-fun.html",
+				"tags": ["Microposts"]
+			},
+			{
+				"id": "http://ichris.micro.blog/2026/12/02/recommended-by-internet-friends.html",
+				"title": "Recommended by Internet Friends",
+				"content_html": "<p>A list of movies from people whose suggestions I appreciate but I’ve never actually sat with and watched a movie beside them so do I really trust what they recommend? 😊</p> <ul> <li> <a href=\"https://letterboxd.com/film/mouse-2026/\">Mouse</a> </li> </ul>\n",
+				"content_text": "<p>A list of movies from people whose suggestions I appreciate but I’ve never actually sat with and watched a movie beside them so do I really trust what they recommend? 😊</p> <ul> <li> <a href=\"https://letterboxd.com/film/mouse-2026/\">Mouse</a> </li> </ul>\n",
+				"date_published": "2026-12-02T07:48:58-06:00",
+				"url": "https://microblog.chrisenns.com/2026/12/02/recommended-by-internet-friends.html",
+				"tags": ["Longform"]
+			},
+			{
+				"id": "http://ichris.micro.blog/2026/12/01/turns-out-i-listened-to.html",
+				
+				"content_html": "<p>Turns out I listened to myself a lot this year. (I&rsquo;m pretty sure this was a mistake because I didn&rsquo;t actual listen all that much on Apple Podcasts.)</p>\n<img src=\"uploads/2026/049ac20e9a.jpg\" width=\"337\" height=\"600\" alt=\"Chris Enns hosts a daily(ish) podcast that a listener played 276 episodes of, totaling nearly 46 hours and peaking in August.\">\n",
+				"content_text": "Turns out I listened to myself a lot this year. (I'm pretty sure this was a mistake because I didn't actual listen all that much on Apple Podcasts.)\n\n<img src=\"uploads/2026/049ac20e9a.jpg\" width=\"337\" height=\"600\" alt=\"Chris Enns hosts a daily(ish) podcast that a listener played 276 episodes of, totaling nearly 46 hours and peaking in August.\">\n",
+				"date_published": "2026-12-01T10:35:33-06:00",
+				"url": "https://microblog.chrisenns.com/2026/12/01/turns-out-i-listened-to.html",
+				"tags": ["Podcasting","Microposts"]
+			},
+			{
 				"id": "http://ichris.micro.blog/2026/12/01/does-every-podcaster-podcast-hosting.html",
 				
 				"content_html": "<p>Does every podcaster, podcast hosting company,  and podcast listening need to build AI transcription services in?</p>\n",
@@ -45,8 +72,8 @@
 			{
 				"id": "http://ichris.micro.blog/2026/11/28/the-marvels.html",
 				"title": "The Marvels, 2023 - ★★★½",
-				"content_html": "<p><img src=\"uploads/2026/536970-the-marvels-0-600-0-900-crop.jpg\"/></p> <p>Watched on Saturday November 28, 2026.</p>\n",
-				"content_text": "<p><img src=\"uploads/2026/536970-the-marvels-0-600-0-900-crop.jpg\"/></p> <p>Watched on Saturday November 28, 2026.</p>\n",
+				"content_html": "<p><img src=\"https://cdn.uploads.micro.blog/1068/2026/536970-the-marvels-0-600-0-900-crop.jpg\"/></p> <p>Watched on Saturday November 28, 2026.</p>\n",
+				"content_text": "<p><img src=\"https://cdn.uploads.micro.blog/1068/2026/536970-the-marvels-0-600-0-900-crop.jpg\"/></p> <p>Watched on Saturday November 28, 2026.</p>\n",
 				"date_published": "2026-11-28T16:54:27-06:00",
 				"url": "https://microblog.chrisenns.com/2026/11/28/the-marvels.html",
 				"tags": ["Longform"]
