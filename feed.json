@@ -7,6 +7,33 @@
 	"items": [
 		
 			{
+				"id": "http://ichris.micro.blog/2026/12/03/today-on-the-podcast-if.html",
+				
+				"content_html": "<p>Today on the podcast, if you could only use one social app forever, which would you pick? <a href=\"https://daily.chrisenns.com/s2/353\">daily.chrisenns.com/s2/353</a></p>\n<p>I’m publishing a podcast episode a day for a year, day 106, Dec 3, 2026 edition.</p>\n",
+				"content_text": "Today on the podcast, if you could only use one social app forever, which would you pick? [daily.chrisenns.com/s2/353](https://daily.chrisenns.com/s2/353)\n\nI’m publishing a podcast episode a day for a year, day 106, Dec 3, 2026 edition.\n",
+				"date_published": "2026-12-03T10:31:22-06:00",
+				"url": "https://microblog.chrisenns.com/2026/12/03/today-on-the-podcast-if.html",
+				"tags": ["Podcasting","Microposts"]
+			},
+			{
+				"id": "http://ichris.micro.blog/2026/12/03/i-found-my-new-alarm.html",
+				
+				"content_html": "<p>I found <a href=\"https://vt.tiktok.com/ZSsqEEmm8/\">my new alarm clock sound</a>.</p>\n",
+				"content_text": "I found [my new alarm clock sound](https://vt.tiktok.com/ZSsqEEmm8/). \n",
+				"date_published": "2026-12-03T07:28:24-06:00",
+				"url": "https://microblog.chrisenns.com/2026/12/03/i-found-my-new-alarm.html",
+				"tags": ["Microposts"]
+			},
+			{
+				"id": "http://ichris.micro.blog/2026/12/02/new-blog-post-do-you.html",
+				
+				"content_html": "<p>New blog post: <a href=\"https://chrisenns.com/2026/12/is-your-phone-number-sacred-anymore/\">Do you view your phone number as private anymore?</a></p>\n",
+				"content_text": "New blog post: [Do you view your phone number as private anymore?](https://chrisenns.com/2026/12/is-your-phone-number-sacred-anymore/)\n",
+				"date_published": "2026-12-02T09:37:20-06:00",
+				"url": "https://microblog.chrisenns.com/2026/12/02/new-blog-post-do-you.html",
+				"tags": ["Microposts"]
+			},
+			{
 				"id": "http://ichris.micro.blog/2026/12/02/i-genuinely-appreciate-the-fun.html",
 				
 				"content_html": "<p>I genuinely appreciate the fun Threads is trying to have with social media. Look at all the options for post &ldquo;flair&rdquo; or whatever that kind of stuff is called. I still assume it&rsquo;ll get taken over by ads and ruined by Meta eventually.</p>\n<img src=\"uploads/2026/cleanshot-2026-12-02-at-9.21.41-am.png\" width=\"600\" height=\"277\" alt=\"The Threads posting social media interface shows a new thread creation window with a row of icons for adding images, GIFs, emojis, and other media options, highlighted in yellow.\">\n",
@@ -27,8 +54,8 @@
 			{
 				"id": "http://ichris.micro.blog/2026/12/01/turns-out-i-listened-to.html",
 				
-				"content_html": "<p>Turns out I listened to myself a lot this year. (I&rsquo;m pretty sure this was a mistake because I didn&rsquo;t actual listen all that much on Apple Podcasts.)</p>\n<img src=\"uploads/2026/049ac20e9a.jpg\" width=\"337\" height=\"600\" alt=\"Chris Enns hosts a daily(ish) podcast that a listener played 276 episodes of, totaling nearly 46 hours and peaking in August.\">\n",
-				"content_text": "Turns out I listened to myself a lot this year. (I'm pretty sure this was a mistake because I didn't actual listen all that much on Apple Podcasts.)\n\n<img src=\"uploads/2026/049ac20e9a.jpg\" width=\"337\" height=\"600\" alt=\"Chris Enns hosts a daily(ish) podcast that a listener played 276 episodes of, totaling nearly 46 hours and peaking in August.\">\n",
+				"content_html": "<p>Turns out I listened to myself a lot this year. (I&rsquo;m pretty sure this was a mistake because I didn&rsquo;t actual listen all that much on Apple Podcasts.)</p>\n<img src=\"https://cdn.uploads.micro.blog/1068/2026/049ac20e9a.jpg\" width=\"337\" height=\"600\" alt=\"Chris Enns hosts a daily(ish) podcast that a listener played 276 episodes of, totaling nearly 46 hours and peaking in August.\">\n",
+				"content_text": "Turns out I listened to myself a lot this year. (I'm pretty sure this was a mistake because I didn't actual listen all that much on Apple Podcasts.)\n\n<img src=\"https://cdn.uploads.micro.blog/1068/2026/049ac20e9a.jpg\" width=\"337\" height=\"600\" alt=\"Chris Enns hosts a daily(ish) podcast that a listener played 276 episodes of, totaling nearly 46 hours and peaking in August.\">\n",
 				"date_published": "2026-12-01T10:35:33-06:00",
 				"url": "https://microblog.chrisenns.com/2026/12/01/turns-out-i-listened-to.html",
 				"tags": ["Podcasting","Microposts"]
